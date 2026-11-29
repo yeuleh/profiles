@@ -349,6 +349,10 @@ DOMAIN-SUFFIX,whatsapp.net,PROXY
 DOMAIN-KEYWORD,.facebook.,PROXY
 # > Microsoft
 DOMAIN-SUFFIX,aka.ms,PROXY
+DOMAIN-SUFFIX,microsoftonline.com,PROXY
+DOMAIN-SUFFIX,office.com,PROXY
+DOMAIN-SUFFIX,office365.com,PROXY
+DOMAIN-SUFFIX,sharepoint.com,PROXY
 DOMAIN-SUFFIX,github.blog,PROXY
 DOMAIN-SUFFIX,github.com,PROXY
 DOMAIN-SUFFIX,github.io,PROXY
@@ -479,7 +483,6 @@ DOMAIN-SUFFIX,jhu.edu,PROXY
 DOMAIN-SUFFIX,jstor.org,PROXY
 DOMAIN-SUFFIX,karger.com,PROXY
 DOMAIN-SUFFIX,libguides.com,PROXY
-DOMAIN-SUFFIX,madsrevolution.net,PROXY
 DOMAIN-SUFFIX,mdpi.com,PROXY
 DOMAIN-SUFFIX,mpg.de,PROXY
 DOMAIN-SUFFIX,myilibrary.com,PROXY
@@ -615,6 +618,20 @@ DOMAIN-SUFFIX,anthropic.com,PROXY
 DOMAIN-SUFFIX,claude.ai,PROXY
 DOMAIN-SUFFIX,claude.com,PROXY
 DOMAIN-SUFFIX,claudeusercontent.com,PROXY
+# > Google AI / Gemini / Antigravity
+DOMAIN-SUFFIX,gemini.google.com,PROXY
+DOMAIN-SUFFIX,bard.google.com,PROXY
+DOMAIN-SUFFIX,aistudio.google.com,PROXY
+DOMAIN-SUFFIX,makersuite.google.com,PROXY
+DOMAIN-SUFFIX,notebooklm.google.com,PROXY
+DOMAIN-SUFFIX,labs.google,PROXY
+DOMAIN-SUFFIX,antigravity.google,PROXY
+DOMAIN-SUFFIX,generativelanguage.googleapis.com,PROXY
+DOMAIN-SUFFIX,alkalimakersuite-pa.clients6.google.com,PROXY
+DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com,PROXY
+DOMAIN-SUFFIX,aisandbox-pa.googleapis.com,PROXY
+DOMAIN-SUFFIX,daily-cloudcode-pa.googleapis.com,PROXY
+DOMAIN-SUFFIX,cloudcode-pa.googleapis.com,PROXY
 # > xAI
 DOMAIN-SUFFIX,x.ai,PROXY
 DOMAIN-SUFFIX,grok.com,PROXY
@@ -698,19 +715,31 @@ DOMAIN-SUFFIX,ideogram.ai,PROXY
 DOMAIN-SUFFIX,leonardo.ai,PROXY
 # Lovart
 DOMAIN-SUFFIX,lovart.ai,PROXY
-# > 中国厂商国际版
+# > 中国厂商国际版（国内直连版见 China.list）
+DOMAIN-SUFFIX,kimi.ai,PROXY
+DOMAIN-SUFFIX,moonshot.ai,PROXY
+DOMAIN-SUFFIX,z.ai,PROXY
+DOMAIN-SUFFIX,minimax.io,PROXY
+DOMAIN-SUFFIX,hailuoai.video,PROXY
+DOMAIN-SUFFIX,siliconflow.com,PROXY
 DOMAIN-SUFFIX,qwen.ai,PROXY
 DOMAIN-SUFFIX,klingai.com,PROXY
 DOMAIN-SUFFIX,trae.ai,PROXY
 DOMAIN-SUFFIX,traeapi.us,PROXY
 DOMAIN-SUFFIX,vidu.com,PROXY
-# Qoder / JOOX（自 666OS 迁入）
+# Qoder（自 666OS 迁入；joox.com 已在 Streaming.list 中，去重）
 DOMAIN-SUFFIX,qoder.com,PROXY
-DOMAIN-SUFFIX,joox.com,PROXY
 # > Developer & Collaboration
 DOMAIN-SUFFIX,ghcr.io,PROXY
 DOMAIN-SUFFIX,docker.com,PROXY
 DOMAIN-SUFFIX,docker.io,PROXY
+DOMAIN-SUFFIX,dhi.io,PROXY
+DOMAIN-SUFFIX,gcr.io,PROXY
+DOMAIN-SUFFIX,quay.io,PROXY
+DOMAIN-SUFFIX,registry.k8s.io,PROXY
+DOMAIN-SUFFIX,github.dev,PROXY
+DOMAIN-SUFFIX,vscode.dev,PROXY
+DOMAIN-SUFFIX,copilot.microsoft.com,PROXY
 DOMAIN-SUFFIX,npmjs.com,PROXY
 DOMAIN-SUFFIX,npmjs.org,PROXY
 DOMAIN-SUFFIX,pypi.org,PROXY
@@ -723,6 +752,7 @@ DOMAIN-SUFFIX,notion.com,PROXY
 DOMAIN-SUFFIX,slack.com,PROXY
 DOMAIN-SUFFIX,slack-edge.com,PROXY
 DOMAIN-SUFFIX,slack-imgs.com,PROXY
+DOMAIN-SUFFIX,zoom.us,PROXY
 
 # (Region-Restricted Access Denied)
 DOMAIN-SUFFIX,aicoin.com,PROXY

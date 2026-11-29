@@ -6,13 +6,13 @@ DOMAIN,bdtj.tagtic.cn,DIRECT
 # > Alibaba
 DOMAIN,log.mmstat.com,DIRECT
 DOMAIN,sycm.mmstat.com,DIRECT
-# > Google
-DOMAIN-SUFFIX,blog.google,DIRECT
-DOMAIN-SUFFIX,googletraveladservices.com,DIRECT
-DOMAIN,clientservices.googleapis.com,DIRECT
-DOMAIN,update.googleapis.com,DIRECT
-DOMAIN,dl.google.com,DIRECT
-DOMAIN,dl.l.google.com,DIRECT
+# > Microsoft Outlook（exact 直连例外，须先于 Global.list 的 office365.com 后缀命中；自 China.list 迁入）
+DOMAIN,outlook.office365.com,DIRECT
+DOMAIN,smtp-mail.outlook.com,DIRECT
+DOMAIN,smtp.office365.com,DIRECT
+# > Google 国内镜像例外（避免被 Global.list 的 DOMAIN-KEYWORD,google 误拉进代理）
+DOMAIN-SUFFIX,googleapis.cn,DIRECT
+DOMAIN-SUFFIX,gstatic.cn,DIRECT
 # >> Firebase Cloud Messaging
 DOMAIN,mtalk.google.com,DIRECT
 DOMAIN,alt1-mtalk.google.com,DIRECT
@@ -35,3 +35,5 @@ DOMAIN,analytics.strava.com,DIRECT
 # > Umeng
 DOMAIN,msg.umeng.com,DIRECT
 DOMAIN,msg.umengcloud.com,DIRECT
+# > Bing 中国（避免被 Global.list 的 bing.com 后缀连带代理）
+DOMAIN-SUFFIX,cn.bing.com,DIRECT

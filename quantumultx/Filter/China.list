@@ -5,10 +5,7 @@ DOMAIN-SUFFIX,snapdrop.net,DIRECT
 DOMAIN,download.jetbrains.com,DIRECT
 DOMAIN,origin-a.akamaihd.net,DIRECT
 # ---(Microsoft)---
-# > Outlook
-DOMAIN,outlook.office365.com,DIRECT
-DOMAIN,smtp-mail.outlook.com,DIRECT
-DOMAIN,smtp.office365.com,DIRECT
+# > Outlook（直连例外已移至 Unbreak.list，避免被 Global 的 office365.com 后缀遮蔽）
 # > Windows Server Update Services
 DOMAIN-SUFFIX,dl.delivery.mp.microsoft.com,DIRECT
 DOMAIN-SUFFIX,update.microsoft.com,DIRECT
@@ -73,18 +70,27 @@ DOMAIN-SUFFIX,tjupt.org,DIRECT
 # > Taobao
 DOMAIN-SUFFIX,taobao.com,DIRECT
 
-# > Domestic AI
+# > Domestic AI（DIRECT；各家国际版已列入 Global.list）
 DOMAIN-SUFFIX,deepseek.com,DIRECT
 DOMAIN-SUFFIX,kimi.com,DIRECT
 DOMAIN-SUFFIX,moonshot.cn,DIRECT
 DOMAIN-SUFFIX,bigmodel.cn,DIRECT
+DOMAIN-SUFFIX,hailuoai.com,DIRECT
+DOMAIN-SUFFIX,minimax.cn,DIRECT
 DOMAIN-SUFFIX,modelscope.cn,DIRECT
 DOMAIN-SUFFIX,siliconflow.cn,DIRECT
+DOMAIN-SUFFIX,yiyan.com,DIRECT
+DOMAIN-SUFFIX,baidubce.com,DIRECT
+# aliyuncs.com 为阿里云 API 共享域；国际版 dashscope-intl 如需代理请加 exact 覆盖
+DOMAIN-SUFFIX,aliyuncs.com,DIRECT
+DOMAIN-SUFFIX,volces.com,DIRECT
+DOMAIN,yuanbao.tencent.com,DIRECT
 # > AWS China
 DOMAIN-SUFFIX,amazonaws.cn,DIRECT
 # > Azure China (21Vianet)
 DOMAIN-SUFFIX,azure.cn,DIRECT
 DOMAIN-SUFFIX,chinacloudapi.cn,DIRECT
 DOMAIN-SUFFIX,windowsazure.cn,DIRECT
+DOMAIN-SUFFIX,partner.microsoftonline.cn,DIRECT
 
 GEOIP,CN,DIRECT
