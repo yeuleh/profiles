@@ -1,29 +1,29 @@
 payload:
   # > LAN / Private（自 666OS Private/PrivateIP 精选迁入，2026-10；
   #    arpa 反解域与直连不可达的 NTP 源已略；QX 侧对应 filter_local LAN 段 + [dns] 路由器域名）
-  # >> 保留网段（IPv4）。注：198.18.0.0/15 含 fake-ip 默认池，如自定义 fake-ip 段请按需调整
-  - IP-CIDR,0.0.0.0/8
-  - IP-CIDR,10.0.0.0/8
-  - IP-CIDR,100.64.0.0/10
-  - IP-CIDR,127.0.0.0/8
-  - IP-CIDR,169.254.0.0/16
-  - IP-CIDR,172.16.0.0/12
-  - IP-CIDR,192.0.0.0/24
-  - IP-CIDR,192.0.2.0/24
-  - IP-CIDR,192.88.99.0/24
-  - IP-CIDR,192.168.0.0/16
-  - IP-CIDR,198.18.0.0/15
-  - IP-CIDR,198.51.100.0/24
-  - IP-CIDR,203.0.113.0/24
-  - IP-CIDR,224.0.0.0/4
-  - IP-CIDR,240.0.0.0/4
+  # >> 保留网段（IPv4）。均附加 no-resolve 防止顶置时触发海外域名提前本地解析；
+  #    已排除 198.18.0.0/15（Mihomo / Quantumult X 默认 Fake-IP 与 TUN 池）
+  - IP-CIDR,0.0.0.0/8,no-resolve
+  - IP-CIDR,10.0.0.0/8,no-resolve
+  - IP-CIDR,100.64.0.0/10,no-resolve
+  - IP-CIDR,127.0.0.0/8,no-resolve
+  - IP-CIDR,169.254.0.0/16,no-resolve
+  - IP-CIDR,172.16.0.0/12,no-resolve
+  - IP-CIDR,192.0.0.0/24,no-resolve
+  - IP-CIDR,192.0.2.0/24,no-resolve
+  - IP-CIDR,192.88.99.0/24,no-resolve
+  - IP-CIDR,192.168.0.0/16,no-resolve
+  - IP-CIDR,198.51.100.0/24,no-resolve
+  - IP-CIDR,203.0.113.0/24,no-resolve
+  - IP-CIDR,224.0.0.0/4,no-resolve
+  - IP-CIDR,240.0.0.0/4,no-resolve
   # >> 保留网段（IPv6）
-  - IP-CIDR6,::/127
-  - IP-CIDR6,100::/64
-  - IP-CIDR6,2001:db8::/32
-  - IP-CIDR6,fc00::/7
-  - IP-CIDR6,fe80::/10
-  - IP-CIDR6,ff00::/8
+  - IP-CIDR6,::/127,no-resolve
+  - IP-CIDR6,100::/64,no-resolve
+  - IP-CIDR6,2001:db8::/32,no-resolve
+  - IP-CIDR6,fc00::/7,no-resolve
+  - IP-CIDR6,fe80::/10,no-resolve
+  - IP-CIDR6,ff00::/8,no-resolve
   # >> 路由器 / NAS 管理域名（被 DNS 劫持到网关私网地址，走代理则无法打开管理页）
   - DOMAIN-SUFFIX,tplogin.cn
   - DOMAIN-SUFFIX,tplinkwifi.net
@@ -46,5 +46,5 @@ payload:
   - DOMAIN-SUFFIX,plex.direct
   - DOMAIN-SUFFIX,ts.net
   - DOMAIN,localhost
-  - DOMAIN,lan
+  - DOMAIN-SUFFIX,lan
   - DOMAIN-SUFFIX,local

@@ -200,6 +200,20 @@ payload:
   - DOMAIN-SUFFIX,claude.ai
   - DOMAIN-SUFFIX,claude.com
   - DOMAIN-SUFFIX,claudeusercontent.com
+  # >> Google AI / Gemini / Antigravity
+  - DOMAIN-SUFFIX,gemini.google.com
+  - DOMAIN-SUFFIX,bard.google.com
+  - DOMAIN-SUFFIX,aistudio.google.com
+  - DOMAIN-SUFFIX,makersuite.google.com
+  - DOMAIN-SUFFIX,notebooklm.google.com
+  - DOMAIN-SUFFIX,labs.google
+  - DOMAIN-SUFFIX,antigravity.google
+  - DOMAIN-SUFFIX,generativelanguage.googleapis.com
+  - DOMAIN-SUFFIX,alkalimakersuite-pa.clients6.google.com
+  - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
+  - DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
+  - DOMAIN-SUFFIX,daily-cloudcode-pa.googleapis.com
+  - DOMAIN-SUFFIX,cloudcode-pa.googleapis.com
   # >> xAI
   - DOMAIN-SUFFIX,x.ai
   - DOMAIN-SUFFIX,grok.com
@@ -292,9 +306,8 @@ payload:
   - DOMAIN-SUFFIX,trae.ai
   - DOMAIN-SUFFIX,traeapi.us
   - DOMAIN-SUFFIX,vidu.com
-  # >> Qoder / JOOX（自 666OS 迁入）
+  # >> Qoder（自 666OS 迁入；joox.com 已在 Streaming.yaml 中，去重）
   - DOMAIN-SUFFIX,qoder.com
-  - DOMAIN-SUFFIX,joox.com
   # > Alibaba Cloud（国际站；国内站 aliyuncs.com 见 China.yaml）
   - DOMAIN-SUFFIX,alibabacloud.com
   - DOMAIN-SUFFIX,alibabacloud.co.in
@@ -428,12 +441,18 @@ payload:
   - DOMAIN-SUFFIX,trellocdn.com
   - DOMAIN-SUFFIX,browserleaks.com
   - DOMAIN-SUFFIX,whatismyip.com
-  # > Docker（官方：docs.docker.com/desktop/setup/allow-list）
+  # > Docker & Container Registries（官方：docs.docker.com/desktop/setup/allow-list）
   - DOMAIN-SUFFIX,docker.com
   - DOMAIN-SUFFIX,docker.io
   - DOMAIN-SUFFIX,dhi.io
+  - DOMAIN-SUFFIX,gcr.io
+  - DOMAIN-SUFFIX,quay.io
+  - DOMAIN-SUFFIX,registry.k8s.io
   # > Dev & Collaboration
   - DOMAIN-SUFFIX,gitlab.com
+  - DOMAIN-SUFFIX,github.dev
+  - DOMAIN-SUFFIX,vscode.dev
+  - DOMAIN-SUFFIX,copilot.microsoft.com
   - DOMAIN-SUFFIX,npmjs.org
   - DOMAIN-SUFFIX,npmjs.com
   - DOMAIN-SUFFIX,pypi.org
@@ -633,7 +652,6 @@ payload:
   - DOMAIN-SUFFIX,jstor.org
   - DOMAIN-SUFFIX,karger.com
   - DOMAIN-SUFFIX,libguides.com
-  - DOMAIN-SUFFIX,madsrevolution.net
   - DOMAIN-SUFFIX,mdpi.com
   - DOMAIN-SUFFIX,mpg.de
   - DOMAIN-SUFFIX,myilibrary.com

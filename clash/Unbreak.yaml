@@ -5,14 +5,10 @@ payload:
   - DOMAIN,outlook.office365.com
   - DOMAIN,smtp-mail.outlook.com
   - DOMAIN,smtp.office365.com
-  # > Google
-  - DOMAIN-SUFFIX,blog.google
-  - DOMAIN-SUFFIX,googletraveladservices.com
-  - DOMAIN,clientservices.googleapis.com
-  - DOMAIN,dl.google.com
-  - DOMAIN,dl.l.google.com
-  - DOMAIN,update.googleapis.com
-  # >> Firebase Cloud Messaging
+  # > Google 国内镜像例外（避免被 Global.yaml 的 DOMAIN-KEYWORD,google 误拉进代理）
+  - DOMAIN-SUFFIX,googleapis.cn
+  - DOMAIN-SUFFIX,gstatic.cn
+  # >> Firebase Cloud Messaging（配合 hosts 走直连低延迟推送）
   - DOMAIN,mtalk.google.com
   - DOMAIN,alt1-mtalk.google.com
   - DOMAIN,alt2-mtalk.google.com
