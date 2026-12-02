@@ -37,3 +37,19 @@ DOMAIN,msg.umeng.com,DIRECT
 DOMAIN,msg.umengcloud.com,DIRECT
 # > Bing 中国（避免被 Global.list 的 bing.com 后缀连带代理）
 DOMAIN-SUFFIX,cn.bing.com,DIRECT
+# > Microsoft Teams & Office CDN（会议与静态资源直连例外）
+DOMAIN-SUFFIX,teams.microsoft.com,DIRECT
+DOMAIN-SUFFIX,teams.microsoftonline.cn,DIRECT
+DOMAIN-SUFFIX,cdn.office.net,DIRECT
+# > Adobe Creative Cloud（防 Advertising/Hijacking 规则误拦正版激活与登录，直连满速更新）
+DOMAIN-SUFFIX,adobe.com,DIRECT
+DOMAIN-SUFFIX,adobedtm.com,DIRECT
+DOMAIN-SUFFIX,adobeccstatic.com,DIRECT
+DOMAIN-SUFFIX,adobe.io,DIRECT
+DOMAIN-SUFFIX,adobesc.com,DIRECT
+DOMAIN-SUFFIX,adobelogin.com,DIRECT
+DOMAIN-SUFFIX,connect.ffc.adobeoobe.com,DIRECT
+DOMAIN-SUFFIX,adobe.tt.omtrdc.net,DIRECT
+DOMAIN-SUFFIX,substance3d.com,DIRECT
+# > Tencent Bugly（防 Advertising 拦截导致腾讯会议等客户端异常重试）
+DOMAIN-SUFFIX,rqd.qq.com,DIRECT

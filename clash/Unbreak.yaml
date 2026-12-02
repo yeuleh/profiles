@@ -20,3 +20,19 @@ payload:
   - DOMAIN,alt8-mtalk.google.com
   # > Bing 中国（避免被 Global.yaml 的 bing.com 后缀连带代理）
   - DOMAIN-SUFFIX,cn.bing.com
+  # > Microsoft Teams & Office CDN（会议与静态资源直连例外）
+  - DOMAIN-SUFFIX,teams.microsoft.com
+  - DOMAIN-SUFFIX,teams.microsoftonline.cn
+  - DOMAIN-SUFFIX,cdn.office.net
+  # > Adobe Creative Cloud（防去广告/防盗版规则误拦正版激活与登录，直连满速更新）
+  - DOMAIN-SUFFIX,adobe.com
+  - DOMAIN-SUFFIX,adobedtm.com
+  - DOMAIN-SUFFIX,adobeccstatic.com
+  - DOMAIN-SUFFIX,adobe.io
+  - DOMAIN-SUFFIX,adobesc.com
+  - DOMAIN-SUFFIX,adobelogin.com
+  - DOMAIN-SUFFIX,connect.ffc.adobeoobe.com
+  - DOMAIN-SUFFIX,adobe.tt.omtrdc.net
+  - DOMAIN-SUFFIX,substance3d.com
+  # > Tencent Bugly（防 Advertising 拦截导致腾讯会议等客户端异常重试）
+  - DOMAIN-SUFFIX,rqd.qq.com

@@ -92,5 +92,12 @@ DOMAIN-SUFFIX,azure.cn,DIRECT
 DOMAIN-SUFFIX,chinacloudapi.cn,DIRECT
 DOMAIN-SUFFIX,windowsazure.cn,DIRECT
 DOMAIN-SUFFIX,partner.microsoftonline.cn,DIRECT
+# > 自有域名 / NAS / 办公与常用直连（自 custom-rules 合并，2026-12）
+DOMAIN-SUFFIX,ulenium.cn,DIRECT
+DOMAIN-SUFFIX,synology.com,DIRECT
+DOMAIN-SUFFIX,jmssub.net,DIRECT
+DOMAIN-SUFFIX,jira.toyotanmc.com,DIRECT
+DOMAIN-SUFFIX,baidupcs.com,DIRECT
+DOMAIN-SUFFIX,meeting.tencent.com,DIRECT
 
 GEOIP,CN,DIRECT

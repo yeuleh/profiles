@@ -87,3 +87,11 @@ payload:
   - DOMAIN-SUFFIX,pterclub.com
   - DOMAIN-SUFFIX,springsunday.net
   - DOMAIN-SUFFIX,tjupt.org
+  # > 自有域名 / NAS / 办公与常用直连（自 custom-rules 合并，2026-12）
+  - DOMAIN-SUFFIX,ulenium.cn
+  - DOMAIN-SUFFIX,synology.com
+  - DOMAIN-SUFFIX,jmssub.net
+  - DOMAIN-SUFFIX,jira.toyotanmc.com
+  - DOMAIN-SUFFIX,taobao.com
+  - DOMAIN-SUFFIX,baidupcs.com
+  - DOMAIN-SUFFIX,meeting.tencent.com
