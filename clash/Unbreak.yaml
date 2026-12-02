@@ -5,9 +5,11 @@ payload:
   - DOMAIN,outlook.office365.com
   - DOMAIN,smtp-mail.outlook.com
   - DOMAIN,smtp.office365.com
-  # > Google 国内镜像例外（避免被 Global.yaml 的 DOMAIN-KEYWORD,google 误拉进代理）
-  - DOMAIN-SUFFIX,googleapis.cn
-  - DOMAIN-SUFFIX,gstatic.cn
+  # > Google 前端静态库与连网检测直连例外（切勿放行整域 googleapis.cn，否则国行安卓 Play 商店会被重定向至瘫痪的大陆 GGC 死节点）
+  - DOMAIN,fonts.googleapis.cn
+  - DOMAIN,ajax.googleapis.cn
+  - DOMAIN,fonts.gstatic.cn
+  - DOMAIN,connectivitycheck.gstatic.cn
   # >> Firebase Cloud Messaging（配合 hosts 走直连低延迟推送）
   - DOMAIN,mtalk.google.com
   - DOMAIN,alt1-mtalk.google.com

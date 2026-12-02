@@ -10,9 +10,11 @@ DOMAIN,sycm.mmstat.com,DIRECT
 DOMAIN,outlook.office365.com,DIRECT
 DOMAIN,smtp-mail.outlook.com,DIRECT
 DOMAIN,smtp.office365.com,DIRECT
-# > Google 国内镜像例外（避免被 Global.list 的 DOMAIN-KEYWORD,google 误拉进代理）
-DOMAIN-SUFFIX,googleapis.cn,DIRECT
-DOMAIN-SUFFIX,gstatic.cn,DIRECT
+# > Google 前端静态库与连网检测直连例外（切勿放行整域 googleapis.cn，否则国行安卓 Play 商店会被重定向至瘫痪的大陆 GGC 死节点）
+DOMAIN,fonts.googleapis.cn,DIRECT
+DOMAIN,ajax.googleapis.cn,DIRECT
+DOMAIN,fonts.gstatic.cn,DIRECT
+DOMAIN,connectivitycheck.gstatic.cn,DIRECT
 # >> Firebase Cloud Messaging
 DOMAIN,mtalk.google.com,DIRECT
 DOMAIN,alt1-mtalk.google.com,DIRECT
