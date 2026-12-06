@@ -1,0 +1,21 @@
+payload:
+  # Google Play package delivery (including regional GGC hosts)
+  - DOMAIN-SUFFIX,xn--ngstr-lra8j.com
+  - DOMAIN-SUFFIX,gvt1.com
+  - DOMAIN,play.googleapis.com
+  - DOMAIN,play-fe.googleapis.com
+  - DOMAIN,play.googleapis.cn
+  - DOMAIN,play-fe.googleapis.cn
+  - DOMAIN,play.googlezip.net
+  - DOMAIN,dl.google.com
+  # GitHub archives, release assets and raw content, not web/API/SSH
+  - DOMAIN,codeload.github.com
+  - DOMAIN,release-assets.githubusercontent.com
+  - DOMAIN,objects.githubusercontent.com
+  - DOMAIN,objects-origin.githubusercontent.com
+  - DOMAIN,raw.githubusercontent.com
+  - DOMAIN,github-releases.githubusercontent.com
+  # Homebrew packages and metadata; GHCR also serves non-Homebrew images.
+  - DOMAIN,ghcr.io
+  - DOMAIN,pkg-containers.githubusercontent.com
+  - DOMAIN,formulae.brew.sh
